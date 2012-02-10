@@ -61,8 +61,8 @@
 			/>
 			<Tool
 				Name="VCLinkerTool"
-				AdditionalDependencies="berkelium_d.lib"
-				OutputFile="..\$(ProjectName)_d.exe"
+				AdditionalDependencies="../../bin/berkelium_d.lib"
+				OutputFile="..\..\bin\$(ProjectName)_d.exe"
 				LinkIncremental="2"
 				AdditionalLibraryDirectories=".."
 				GenerateDebugInformation="true"
@@ -137,8 +137,8 @@
 			/>
 			<Tool
 				Name="VCLinkerTool"
-				AdditionalDependencies="berkelium.lib"
-				OutputFile="..\$(ProjectName).exe"
+				AdditionalDependencies="../../bin/berkelium.lib"
+				OutputFile="..\..\bin\$(ProjectName).exe"
 				LinkIncremental="1"
 				AdditionalLibraryDirectories=".."
 				GenerateDebugInformation="true"
