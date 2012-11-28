@@ -1,7 +1,7 @@
-Index: /home/matt/src/berkelium/build/chromium/src/third_party/zlib/contrib/minizip/ioapi.h
+Index: third_party/zlib/contrib/minizip/ioapi.h
 ===================================================================
---- /home/matt/src/berkelium/build/chromium/src/third_party/zlib/contrib/minizip/ioapi.h	(revision 87952)
-+++ /home/matt/src/berkelium/build/chromium/src/third_party/zlib/contrib/minizip/ioapi.h	(working copy)
+--- third_party/zlib/contrib/minizip/ioapi.h	(revision 87952)
++++ third_party/zlib/contrib/minizip/ioapi.h	(working copy)
 @@ -31,6 +31,12 @@
  #endif
  #endif
