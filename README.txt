@@ -1,5 +1,5 @@
 NOTE: This package is no longer maintained. You probably want to try
-the Chromium Embedded Framework instead: http://code.google.com/p/chromiumembedded/
+the Chromium Embedded Framework instead: https://bitbucket.org/chromiumembedded/cef
 
 Berkelium copyright (C) 2009-2010 The Sirikata team.
 
